@@ -13,7 +13,7 @@ func main() {
 		time.Sleep(time.Second * 5)
 		v, _ := mem.VirtualMemory()
 
-		if v.UsedPercent < 92 {
+		if v.UsedPercent > 92 {
 			connections, _ := net.Connections("tcp")
 			for _, c := range connections {
 				switch {
